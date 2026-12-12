@@ -25,7 +25,13 @@
     <button data-view="import">Import</button>
   </nav>
   <div class="spacer"></div>
-  <button class="ghost cut help" data-act="tour" aria-label="Show the guide" title="Guide">?</button>
+  <div class="help-wrap">
+    <button class="ghost cut help" data-act="help" aria-label="Help" title="Help">?</button>
+    <div class="help-menu hide" id="help-menu">
+      <button data-act="tour">Show the guide</button>
+      <button data-act="install">Install the app</button>
+    </div>
+  </div>
   <div id="account"></div>
 </header>
 
@@ -102,6 +108,14 @@
     <input class="field" id="nick-input" maxlength="16" placeholder="3-16 letters, digits or _" autocomplete="off" required>
     <p class="err" id="nick-err"></p>
     <div class="row-actions"><button class="ghost cut" value="cancel" formnovalidate>Later</button><button class="btn cut" id="nick-ok" value="ok">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="install-dialog" aria-labelledby="install-title">
+  <form method="dialog">
+    <h2 id="install-title">Install Skinlist</h2>
+    <div id="install-body"></div>
+    <div class="row-actions"><button type="button" class="ghost cut hide" id="install-copy">Copy link</button><button class="btn cut" value="ok">Got it</button></div>
   </form>
 </dialog>
 

@@ -3,6 +3,7 @@ import { loadCatalog, TIERS, CATEGORIES, TIER_ICON, indicativeVP } from "./catal
 import { buildIndex, parseList } from "./match.js";
 import { sanitizeItems, applyChange, mergeItems, sameItems, toBackup, parseBackup, LOCAL_KEY } from "./wishlist.js";
 import * as cloud from "./cloud.js";
+import { installMode, shouldNag } from "./install.js";
 
 const PAGE = 60; // cards rendered per "Show more": 1400 cards with images at once is slow on phones
 const PRIO = ["", "Low", "Medium", "High"];
@@ -422,6 +423,7 @@ function endTour() {
   if (!tour) return;
   tour.block.remove(); tour.hole.remove(); tour.tip.remove(); tour = null;
   try { localStorage.setItem(TOUR_KEY, "1"); } catch { /* fine: it shows again next time */ }
+  setTimeout(showInstallBar, 1500); // never on top of the tour: offered once it's over
 }
 
 function showStep(i, dir) {
@@ -465,6 +467,51 @@ function placeTour() {
   Object.assign(tip.style, { left: `${left}px`, top: `${top}px` });
 }
 
+// ---------- install the app ----------
+
+const INSTALL_KEY = "skinlist.install.v1";
+let installPrompt = null; // Chrome's deferred install dialog, when it offers one
+const readInstall = () => { try { return JSON.parse(localStorage.getItem(INSTALL_KEY)) ?? {}; } catch { return {}; } };
+const writeInstall = (v) => { try { localStorage.setItem(INSTALL_KEY, JSON.stringify(v)); } catch { /* it just shows again */ } };
+const currentInstallMode = () => installMode({
+  ua: navigator.userAgent, touch: navigator.maxTouchPoints > 1, hasPrompt: Boolean(installPrompt),
+  standalone: matchMedia("(display-mode: standalone)").matches || navigator.standalone === true,
+});
+
+const INSTALL_STEPS = {
+  ios: `<ol class="steps"><li>Tap the <b>Share</b> button <span class="ico">⬆︎</span> (on newer iPhones it's inside the <b>⋯</b> menu).</li>
+    <li>Scroll and tap <b>Add to Home Screen</b> <span class="ico">⊞</span>.</li><li>Tap <b>Add</b>. Skinlist is now on your home screen.</li></ol>`,
+  android: `<ol class="steps"><li>Open the browser menu <span class="ico">⋮</span>.</li>
+    <li>Tap <b>Install app</b> or <b>Add to Home screen</b>.</li><li>Confirm. Skinlist is now on your home screen.</li></ol>`,
+  inapp: `<p>You opened this page inside another app, and those can't install anything.</p>
+    <ol class="steps"><li>Copy the link with the button below, or tap the app's menu and choose <b>Open in browser</b>.</li>
+    <li>Open it in <b>Safari</b> (iPhone) or <b>Chrome</b> (Android) and install from there.</li></ol>`,
+};
+
+async function runInstall(mode) {
+  if (mode === "prompt") {
+    installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    installPrompt = null;
+    if (outcome === "accepted") { writeInstall({ installed: true }); hideInstallBar(); }
+    return;
+  }
+  $("#install-body").innerHTML = INSTALL_STEPS[mode];
+  $("#install-copy").classList.toggle("hide", mode !== "inapp");
+  $("#install-dialog").showModal();
+}
+
+function showInstallBar() {
+  const mode = currentInstallMode();
+  if (!mode || tour || !shouldNag(readInstall(), Date.now()) || $("#install-bar")) return;
+  const bar = Object.assign(document.createElement("div"), { id: "install-bar", className: "install-bar" });
+  bar.innerHTML = `<img src="assets/logo.png" alt=""><p><b>Install Skinlist</b><span>${mode === "inapp" ? "Open it in your browser to install" : "Opens full screen from your home screen"}</span></p>
+    <button class="btn cut" data-install="go">${mode === "prompt" ? "Install" : "How?"}</button>
+    <button class="x" data-install="close" aria-label="Not now">✕</button>`;
+  document.body.append(bar);
+}
+function hideInstallBar() { $("#install-bar")?.remove(); }
+
 async function openFriend(uid) {
   S.friendOpen = { uid, items: null }; render();
   try {
@@ -486,6 +533,12 @@ async function act(el) {
     else if (a === "open") openFriend(el.dataset.uid);
     else if (a === "back") { S.friendOpen = null; render(); }
     else if (a === "tour") startTour();
+    else if (a === "help") {
+      // On a phone "?" offers the guide and the install steps; elsewhere it's just the guide.
+      if (!currentInstallMode()) return startTour();
+      $("#help-menu").classList.toggle("hide");
+    }
+    else if (a === "install") { $("#help-menu").classList.add("hide"); runInstall(currentInstallMode()); }
   } catch (err) { cloudError(err); }
 }
 
@@ -509,6 +562,13 @@ function bind() {
     }
     const o = e.target.closest("[data-own]");
     if (o) { const id = o.dataset.id; setEntry(id, { o: !S.items[id]?.o }); return pop(document.querySelector(`[data-own][data-id="${id}"]`), 1.4); }
+    const ins = e.target.closest("[data-install]");
+    if (ins) {
+      const mode = currentInstallMode();
+      hideInstallBar();
+      return ins.dataset.install === "go" && mode ? runInstall(mode) : writeInstall({ ...readInstall(), dismissed: Date.now() });
+    }
+    if (!e.target.closest("#help-menu, [data-act=help]")) $("#help-menu").classList.add("hide");
     const a = e.target.closest("[data-act]");
     if (a) return act(a);
   });
@@ -620,6 +680,10 @@ function bind() {
   const vd = $("#video-dialog"), video = $("#video");
   vd.addEventListener("close", () => { video.pause(); video.removeAttribute("src"); video.load(); });
   vd.addEventListener("click", (e) => { if (e.target === vd || e.target.id === "video-close") vd.close(); });
+  $("#install-copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(location.href.split("#")[0]); toast("Link copied. Paste it in Safari or Chrome."); }
+    catch { toast("Couldn't copy: use the app's menu → Open in browser.", true); }
+  });
   video.addEventListener("error", () => {
     if (video.getAttribute("src")) $("#video-err").textContent = "This video isn't available right now (it may have moved after a game patch).";
   });
@@ -640,6 +704,13 @@ function bind() {
   });
 }
 
+// Chrome fires this when the page is installable; keep it so our own button can open its dialog.
+addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault(); installPrompt = e;
+  const go = document.querySelector('#install-bar [data-install="go"]'); if (go) go.textContent = "Install";
+});
+addEventListener("appinstalled", () => { writeInstall({ installed: true }); hideInstallBar(); });
+
 async function start() {
   S.items = loadLocal();
   bind();
@@ -659,6 +730,7 @@ async function start() {
   let seen = true;
   try { seen = Boolean(localStorage.getItem(TOUR_KEY)); } catch { /* storage blocked: don't nag every visit */ }
   if (!seen) setTimeout(startTour, 500);
+  else setTimeout(showInstallBar, 3000);
   cloud.initCloud(onCloudState).catch((err) => { console.error(err); toast("Online features unavailable right now.", true); });
 }
 

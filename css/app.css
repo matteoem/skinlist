@@ -184,6 +184,20 @@ dialog h2 { font-size: 26px; margin-bottom: 6px; }
 
 /* guided tour */
 .help { padding: 5px 11px; }
+.help-wrap { position: relative; }
+.help-menu { position: absolute; right: 0; top: calc(100% + 8px); background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; min-width: 180px; z-index: 30; box-shadow: 0 10px 30px #0008; }
+.help-menu button { background: none; border: 0; color: var(--cream); text-align: left; padding: 12px 14px; font: 600 15px "Barlow Condensed"; letter-spacing: .05em; text-transform: uppercase; }
+.help-menu button + button { border-top: 1px solid var(--line); }
+.help-menu button:hover { color: var(--red); }
+.install-bar { position: fixed; left: 10px; right: 10px; bottom: calc(var(--nav, 0px) + env(safe-area-inset-bottom) + 10px); z-index: 25; display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 12px; background: var(--panel2); border: 1px solid var(--line); border-left: 3px solid var(--red); box-shadow: 0 10px 30px #000a; animation: view-in .3s ease-out; }
+.install-bar img { width: 40px; height: 40px; }
+.install-bar p { flex: 1; margin: 0; line-height: 1.2; }
+.install-bar p b { display: block; font: 700 17px "Barlow Condensed"; text-transform: uppercase; letter-spacing: .04em; }
+.install-bar p span { font-size: 13px; color: var(--muted); }
+.install-bar .x { background: none; border: 0; color: var(--muted); font-size: 16px; padding: 8px; }
+.steps { padding-left: 20px; margin: 10px 0 16px; line-height: 1.5; }
+.steps li { margin-bottom: 8px; }
+.steps .ico { display: inline-block; min-width: 22px; text-align: center; padding: 0 4px; background: var(--panel2); border: 1px solid var(--line); }
 .tour-block { position: fixed; inset: 0; z-index: 70; }
 .tour-hole { position: fixed; z-index: 71; pointer-events: none; box-shadow: 0 0 0 9999px rgba(5, 10, 15, .8); outline: 2px solid var(--red); outline-offset: 2px;
   transition: left .3s cubic-bezier(.2, .8, .3, 1), top .3s cubic-bezier(.2, .8, .3, 1), width .3s, height .3s; }

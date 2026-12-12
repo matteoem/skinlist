@@ -1,0 +1,16 @@
+{
+  "name": "valorant-wishlist",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-skinlist \"node --test tests/rules/*.test.js\"",
+    "serve": "python -m http.server 5173",
+    "emulators": "firebase emulators:start --only auth,firestore --project demo-skinlist"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.5.0",
+    "firebase-tools": "^15.39.0"
+  }
+}

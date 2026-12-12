@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1923">
+<title>Skinlist — Valorant skin wishlist</title>
+<meta name="description" content="Search Valorant skins, build your wishlist, see your friends'.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo"><img src="assets/logo.png" alt="" width="38" height="38">SKIN<b>/</b>LIST</div>
+  <nav class="tabs" aria-label="Sections">
+    <button data-view="browse" class="on">Browse</button>
+    <button data-view="wish">Wishlist<span class="badge" id="wish-count">0</span></button>
+    <button data-view="friends">Friends<span class="badge hide" id="req-count">0</span></button>
+    <button data-view="import">Import</button>
+  </nav>
+  <div class="spacer"></div>
+  <button class="ghost cut help" data-act="tour" aria-label="Show the guide" title="Guide">?</button>
+  <div id="account"></div>
+</header>
+
+<div id="loading" class="center-msg">Loading skins…</div>
+
+<section id="view-browse" class="browse hide">
+  <div class="sheet-backdrop" id="backdrop"></div>
+  <aside class="filters" id="filters" aria-label="Filters">
+    <div class="sheet-head"><h3>Filters</h3><button class="link" id="close-filters">Done</button></div>
+    <div class="fl"><h4>Rarity</h4><div class="chips" id="f-tier"></div></div>
+    <div class="fl"><h4>Collection</h4>
+      <input class="field" id="f-theme" list="themes" placeholder="e.g. Prime, Reaver…" autocomplete="off">
+      <datalist id="themes"></datalist>
+    </div>
+    <div class="fl"><h4>Show</h4><div class="chips" id="f-status"></div></div>
+    <button class="link" id="reset-filters">Reset filters</button>
+  </aside>
+  <main class="results">
+    <div class="bar">
+      <h2>Skins</h2><span class="muted" id="count"></span>
+      <div class="spacer"></div>
+      <label class="sort">Sort <select id="sort">
+        <option value="name">Name</option><option value="tier">Rarity</option><option value="weapon">Weapon</option>
+      </select></label>
+      <button class="ghost cut only-mobile" id="open-filters">Filters</button>
+    </div>
+    <nav class="wnav" id="wnav" aria-label="Weapons">
+      <div class="wrow" id="w-cat"></div>
+      <div class="wrow sub" id="w-wep"></div>
+    </nav>
+    <input class="field search" id="q" type="search" placeholder="Search skins, weapons, collections…" autocomplete="off" aria-label="Search">
+
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="ghost cut hide" id="more">Show more</button></div>
+  </main>
+</section>
+
+<section id="view-wish" class="page hide">
+  <div class="page-head">
+    <h2>My wishlist</h2>
+    <div class="spacer"></div>
+    <button class="ghost cut" id="backup">Backup ↓</button>
+    <label class="ghost cut file">Restore ↑<input type="file" id="restore" accept=".json,application/json"></label>
+  </div>
+  <div id="wish-groups"></div>
+  <p class="note">VP prices are indicative, from the rarity tier. Exclusive and melee skins vary.</p>
+</section>
+
+<section id="view-friends" class="page hide"></section>
+
+<section id="view-import" class="page hide">
+  <h2>Paste your old list</h2>
+  <p class="muted">Write it however you like: one skin per line ("reaver op", "prime vandal"), or a weapon name followed by
+    the collections you want for it. "!!!" means you really want it, "maybe" or "?" that you're not sure.</p>
+  <textarea class="field" id="import-text" spellcheck="false" placeholder="Vandal&#10;Prime !!!&#10;Reaver&#10;&#10;Melee&#10;rgx karambit"></textarea>
+  <button class="btn cut" id="import-run">Match</button>
+  <div id="import-results" class="import-results"></div>
+  <div class="import-actions hide" id="import-actions">
+    <label class="sort">Default priority <select id="import-prio"><option value="3">High</option><option value="2" selected>Medium</option><option value="1">Low</option></select></label>
+    <button class="btn cut" id="import-add">Add to wishlist</button>
+  </div>
+</section>
+
+<dialog id="video-dialog" class="video-dlg" aria-labelledby="video-title">
+  <div class="vhead"><h2 id="video-title"></h2><button class="link" id="video-close">Close</button></div>
+  <video id="video" controls playsinline preload="none"></video>
+  <p class="err" id="video-err"></p>
+</dialog>
+
+<dialog id="nick-dialog">
+  <form method="dialog" id="nick-form">
+    <h2>Pick a nickname</h2>
+    <p class="muted">Your friends find you with it. A #tag is added so it's unique. It can't be changed later.</p>
+    <input class="field" id="nick-input" maxlength="16" placeholder="3-16 letters, digits or _" autocomplete="off" required>
+    <p class="err" id="nick-err"></p>
+    <div class="row-actions"><button class="ghost cut" value="cancel" formnovalidate>Later</button><button class="btn cut" id="nick-ok" value="ok">Save</button></div>
+  </form>
+</dialog>
+
+<footer class="legal">Skinlist is a fan project, not endorsed by Riot Games. VALORANT, its skins, sprays and videos are property of Riot Games, Inc. Data from valorant-api.com.</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

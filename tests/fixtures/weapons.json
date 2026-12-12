@@ -1,0 +1,1261 @@
+{
+ "status": 200,
+ "data": [
+  {
+   "uuid": "9c82e19d-4575-0200-1a81-3eacf00cf872",
+   "displayName": "Vandal",
+   "category": "EEquippableCategory::Rifle",
+   "defaultSkinUuid": "27f21d97-4c4b-bd1c-1f08-31830ab0be84",
+   "displayIcon": "https://media.valorant-api.com/weapons/9c82e19d-4575-0200-1a81-3eacf00cf872/displayicon.png",
+   "killStreamIcon": "https://media.valorant-api.com/weapons/9c82e19d-4575-0200-1a81-3eacf00cf872/killstreamicon.png",
+   "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/AKPrimaryAsset",
+   "shopData": {
+    "cost": 2900,
+    "category": "Rifles",
+    "shopOrderPriority": 0,
+    "categoryText": "Assault Rifles",
+    "gridPosition": {
+     "row": 2,
+     "column": 3
+    },
+    "canBeTrashed": true,
+    "image": null,
+    "newImage": "https://media.valorant-api.com/weapons/9c82e19d-4575-0200-1a81-3eacf00cf872/shop/newimage.png",
+    "newImage2": null,
+    "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/AK47WeaponPurchase"
+   },
+   "skins": [
+    {
+     "uuid": "9c808029-48f5-ce89-21c5-88bf4228d2ed",
+     "displayName": "Random Favorite Skin",
+     "themeUuid": "0d7a5bfb-4850-098e-1821-d989bbfd58a8",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/9c808029-48f5-ce89-21c5-88bf4228d2ed/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Random/AK_Random_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "f68018d5-44ff-4ccf-3957-75af660abc12",
+       "displayName": "Standard",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/f68018d5-44ff-4ccf-3957-75af660abc12/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Random/Chromas/Standard/AK_Random_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "b5f4ed55-4e7f-f561-b365-5397f9e5890b",
+       "displayName": "Random Favorite Skin",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/b5f4ed55-4e7f-f561-b365-5397f9e5890b/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Random/Levels/AK_Random_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "27f21d97-4c4b-bd1c-1f08-31830ab0be84",
+     "displayName": "Standard Vandal",
+     "themeUuid": "5a629df4-4765-0214-bd40-fbb96542941f",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/27f21d97-4c4b-bd1c-1f08-31830ab0be84/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Standard/AssaultRifle_AK_Standard_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "19629ae1-4996-ae98-7742-24a240d41f99",
+       "displayName": "Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/19629ae1-4996-ae98-7742-24a240d41f99/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/19629ae1-4996-ae98-7742-24a240d41f99/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Standard/Chromas/Standard/AssaultRifle_AK_Standard_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "1ab72e66-4da3-33a0-164f-908113e075a4",
+       "displayName": "Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/1ab72e66-4da3-33a0-164f-908113e075a4/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Standard/AssaultRifle_AK_Standard_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "e5490f71-455b-74ad-f762-f5a876d4dff9",
+     "displayName": "RGX 11z Pro Vandal",
+     "themeUuid": "5b09613d-470c-74f4-a69a-028474b703a6",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/e5490f71-455b-74ad-f762-f5a876d4dff9/displayicon.png",
+     "wallpaper": "https://media.valorant-api.com/weaponskins/e5490f71-455b-74ad-f762-f5a876d4dff9/wallpaper.png",
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/AK_Afterglow_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "742740d0-4e50-57e1-af32-f991c7c640f8",
+       "displayName": "RGX 11z Pro Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/742740d0-4e50-57e1-af32-f991c7c640f8/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/742740d0-4e50-57e1-af32-f991c7c640f8/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/742740d0-4e50-57e1-af32-f991c7c640f8/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Chromas/Standard/AK_Afterglow_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "700f04e0-41dd-7e10-4103-ab9af60d3447",
+       "displayName": "RGX 11z Pro Vandal Level 5\r\n(Variant 1 Red)",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/700f04e0-41dd-7e10-4103-ab9af60d3447/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/700f04e0-41dd-7e10-4103-ab9af60d3447/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/965ea110-4b39-29f7-e986-58bcbf7bfeb6_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Chromas/Red/AK_Afterglow_Red_PrimaryAsset"
+      },
+      {
+       "uuid": "4df3ba9f-4f72-dea8-c8d3-05a0dc1b7b58",
+       "displayName": "RGX 11z Pro Vandal Level 5\r\n(Variant 2 Blue)",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/4df3ba9f-4f72-dea8-c8d3-05a0dc1b7b58/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/4df3ba9f-4f72-dea8-c8d3-05a0dc1b7b58/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/d12ea5b8-4a76-f370-5e10-07859b7cca81_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Chromas/Blue/AK_Afterglow_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "038c6a4d-4fc5-5886-492c-ff8269661bf9",
+       "displayName": "RGX 11z Pro Vandal Level 5\r\n(Variant 3 Yellow)",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/038c6a4d-4fc5-5886-492c-ff8269661bf9/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/038c6a4d-4fc5-5886-492c-ff8269661bf9/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/af3db52b-491c-f4dd-3fe0-bba2bab65c70_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Chromas/Yellow/AK_Afterglow_Yellow_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "4e435234-49a2-1444-4640-908692c855b8",
+       "displayName": "RGX 11z Pro Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/4e435234-49a2-1444-4640-908692c855b8/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/197511ac-4d5a-97fc-78f8-feb5d090dd20_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Levels/AK_Afterglow_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "524ebe7d-4a3b-cf50-ed55-1092d82cebf9",
+       "displayName": "RGX 11z Pro Vandal Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/ca980cdd-4248-f81c-ad08-9fb8c4725eba_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Levels/AK_Afterglow_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "1561075c-4fe9-882e-39fb-eca6eeab924c",
+       "displayName": "RGX 11z Pro Vandal Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/cc5c3f84-492a-ed13-17f3-70a014351158_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Levels/AK_Afterglow_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "f435e745-462b-c4bd-7ddf-a99ea33a0f16",
+       "displayName": "RGX 11z Pro Vandal Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/45344553-4490-d3aa-d10a-22b023135cbc_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Levels/AK_Afterglow_Lv4_PrimaryAsset"
+      },
+      {
+       "uuid": "796cf1d2-4893-fee7-3401-beb277c726c8",
+       "displayName": "RGX 11z Pro Vandal Level 5",
+       "levelItem": "EEquippableSkinLevelItem::KillCounter",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/e6f5c644-49df-90e0-69f0-b9b6d33cd9a0_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Afterglow/Levels/AK_Afterglow_Lv5_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "74789f33-4632-8052-96d7-258538721a32",
+     "displayName": "Glitchpop Vandal",
+     "themeUuid": "3737b313-45e6-4760-017f-60bc18c765dd",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/74789f33-4632-8052-96d7-258538721a32/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/AK_Cyberpunk2_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "b58f249b-4e8f-5532-6f35-a9b3b39dc15c",
+       "displayName": "Glitchpop Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/b58f249b-4e8f-5532-6f35-a9b3b39dc15c/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/b58f249b-4e8f-5532-6f35-a9b3b39dc15c/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/b58f249b-4e8f-5532-6f35-a9b3b39dc15c/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Chromas/Standard/AK_Cyberpunk2_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "05dc58f4-4170-c088-ba23-fd9a2ddcfa9d",
+       "displayName": "Glitchpop Vandal Level 4\n(Variant 1 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/05dc58f4-4170-c088-ba23-fd9a2ddcfa9d/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/05dc58f4-4170-c088-ba23-fd9a2ddcfa9d/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/05dc58f4-4170-c088-ba23-fd9a2ddcfa9d/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Chromas/Blue/AK_Cyberpunk2_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "16e8a438-4761-1887-3792-7bab966a7483",
+       "displayName": "Glitchpop Vandal Level 4\n(Variant 2 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/16e8a438-4761-1887-3792-7bab966a7483/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/16e8a438-4761-1887-3792-7bab966a7483/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/16e8a438-4761-1887-3792-7bab966a7483/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Chromas/Red/AK_Cyberpunk2_Red_PrimaryAsset"
+      },
+      {
+       "uuid": "d9c26f8e-496a-16c1-36e1-cfb81fb22d5f",
+       "displayName": "Glitchpop Vandal Level 4\n(Variant 3 Gold)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/d9c26f8e-496a-16c1-36e1-cfb81fb22d5f/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d9c26f8e-496a-16c1-36e1-cfb81fb22d5f/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/d9c26f8e-496a-16c1-36e1-cfb81fb22d5f/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Chromas/Gold/AK_Cyberpunk2_Gold_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "7e44fc1b-44fa-cdda-8491-f8a5bca1cfa3",
+       "displayName": "Glitchpop Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/7e44fc1b-44fa-cdda-8491-f8a5bca1cfa3/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/dfd6f8c8-43b5-2f8b-410e-278a1491c768_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Levels/AK_Cyberpunk2_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "c01d91bb-4203-4f78-0b6a-1aae9abb458b",
+       "displayName": "Glitchpop Vandal Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/307efc8f-4994-5cb5-41f7-9eb7c3ab8988_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Levels/AK_Cyberpunk2_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "084e16e5-4340-618f-09ba-128331f9b8cc",
+       "displayName": "Glitchpop Vandal Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/ab475181-4799-3545-54aa-e18e1615f2ba_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Levels/AK_Cyberpunk2_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "7a322cff-4acb-15c4-5006-049655bfa22f",
+       "displayName": "Glitchpop Vandal Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/50d495f7-4b39-e737-cd70-448a7316fbfc_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Cyberpunk2/Levels/AK_Cyberpunk2_Lv4_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "b9ee2457-481c-6776-3f5b-0ca8e8f90c89",
+     "displayName": "Prime Vandal",
+     "themeUuid": "9436fe00-4156-e115-b11f-f69cac91a6a5",
+     "contentTierUuid": "60bca009-4182-7998-dee7-b8a2558dc369",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/b9ee2457-481c-6776-3f5b-0ca8e8f90c89/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/AssaultRifle_AK_HypeBeast_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "a26e0d1d-4886-7d62-6b4f-1996e706463d",
+       "displayName": "Prime Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/a26e0d1d-4886-7d62-6b4f-1996e706463d/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/a26e0d1d-4886-7d62-6b4f-1996e706463d/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/a26e0d1d-4886-7d62-6b4f-1996e706463d/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/Chromas/Standard/AssaultRifle_AK_HypeBeast_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "ad2b0b8b-4da8-9c88-331a-028f2026ab66",
+       "displayName": "Prime Vandal Level 4\r\n(Variant 1 Orange)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/ad2b0b8b-4da8-9c88-331a-028f2026ab66/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/ad2b0b8b-4da8-9c88-331a-028f2026ab66/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/ad2b0b8b-4da8-9c88-331a-028f2026ab66/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/Chromas/Orange/AssaultRifle_AK_HypeBeast_Orange_PrimaryAsset"
+      },
+      {
+       "uuid": "cd3ebdc1-4858-efda-6cee-c683726f8ca9",
+       "displayName": "Prime Vandal Level 4\r\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/cd3ebdc1-4858-efda-6cee-c683726f8ca9/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/cd3ebdc1-4858-efda-6cee-c683726f8ca9/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/cd3ebdc1-4858-efda-6cee-c683726f8ca9/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/Chromas/Blue/AssaultRifle_AK_HypeBeast_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "d43b8d21-4fb2-1224-1392-53ab6d829ed1",
+       "displayName": "Prime Vandal Level 4\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/d43b8d21-4fb2-1224-1392-53ab6d829ed1/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d43b8d21-4fb2-1224-1392-53ab6d829ed1/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/d43b8d21-4fb2-1224-1392-53ab6d829ed1/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/Chromas/Yellow/AssaultRifle_AK_HypeBeast_Yellow_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "c9678d8c-4327-f397-b0ec-dca3c3d6fb15",
+       "displayName": "Prime Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/c9678d8c-4327-f397-b0ec-dca3c3d6fb15/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/d9fe3b9b-6d9e-451f-84bd-b85d7f91a106_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/AssaultRifle_AK_HypeBeast_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "c6f9c7ef-4a35-fa14-c9ed-bd80e37be826",
+       "displayName": "Prime Vandal Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/c6f9c7ef-4a35-fa14-c9ed-bd80e37be826/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/b3ac314b-100a-4822-8464-e0c861ca9171_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/AssaultRifle_AK_HypeBeast_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "fc332008-475f-5555-0155-4cb3bce714ff",
+       "displayName": "Prime Vandal Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/fc332008-475f-5555-0155-4cb3bce714ff/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/3dce5c84-8554-4fba-aaa1-af725779014c_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/AssaultRifle_AK_HypeBeast_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "22821a32-4e04-ad4a-1893-95904c08b264",
+       "displayName": "Prime Vandal Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/22821a32-4e04-ad4a-1893-95904c08b264/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/97f7aa62-ede2-4e34-b5f8-efa798be6e86_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/HypeBeast/AssaultRifle_AK_HypeBeast_Lv4_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "30388628-42f0-606c-82c0-73ad43de997f",
+     "displayName": "Reaver Vandal",
+     "themeUuid": "4479eea8-4820-c69b-3912-f5ac678fcedc",
+     "contentTierUuid": "60bca009-4182-7998-dee7-b8a2558dc369",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/30388628-42f0-606c-82c0-73ad43de997f/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/AK_Soulstealer_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "2bd28382-48c6-8579-83e8-e9b64b783de3",
+       "displayName": "Reaver Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/2bd28382-48c6-8579-83e8-e9b64b783de3/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/2bd28382-48c6-8579-83e8-e9b64b783de3/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/2bd28382-48c6-8579-83e8-e9b64b783de3/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Chromas/Standard/AK_Soulstealer_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "b2a065c0-4632-ccaa-f496-7681dc2a6185",
+       "displayName": "Reaver Vandal Level 4\r\n(Variant 1 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/b2a065c0-4632-ccaa-f496-7681dc2a6185/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/b2a065c0-4632-ccaa-f496-7681dc2a6185/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/b2a065c0-4632-ccaa-f496-7681dc2a6185/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Chromas/Red/AK_Soulstealer_Red_PrimaryAsset"
+      },
+      {
+       "uuid": "db4461e5-40dd-1173-3b64-e5836f92f4dd",
+       "displayName": "Reaver Vandal Level 4\r\n(Variant 2 Black)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/db4461e5-40dd-1173-3b64-e5836f92f4dd/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/db4461e5-40dd-1173-3b64-e5836f92f4dd/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/db4461e5-40dd-1173-3b64-e5836f92f4dd/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Chromas/Black/AK_Soulstealer_Black_PrimaryAsset"
+      },
+      {
+       "uuid": "b2619c1c-4974-4f06-f37b-c68b1d6d7bd1",
+       "displayName": "Reaver Vandal Level 4\r\n(Variant 3 White)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/b2619c1c-4974-4f06-f37b-c68b1d6d7bd1/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/b2619c1c-4974-4f06-f37b-c68b1d6d7bd1/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/b2619c1c-4974-4f06-f37b-c68b1d6d7bd1/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Chromas/White/AK_Soulstealer_White_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "ba42fe63-457a-78ce-4499-47950a698129",
+       "displayName": "Reaver Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/ba42fe63-457a-78ce-4499-47950a698129/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/a6ee2555-4e3a-049e-916a-7ca853dd4568_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Levels/AK_Soulstealer_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "6f9ba692-4618-d0e6-3099-42b4dc5fce89",
+       "displayName": "Reaver Vandal Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/78146b6e-49fc-115d-995e-309c5f18e3fd_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Levels/AK_Soulstealer_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "98597b95-451c-70cf-46fb-31b4c5a54394",
+       "displayName": "Reaver Vandal Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/b21243ec-4cf0-37c0-43b4-15bf84de9d1d_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Levels/AK_Soulstealer_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "8c282914-446a-3e99-095a-cd97df201c8b",
+       "displayName": "Reaver Vandal Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/d262fccc-465a-2da6-74ac-049ef3b3f759_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/Soulstealer/Levels/AK_Soulstealer_Lv4_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "6191bb0b-456f-1a3e-df13-cdb0c1b8b1e4",
+     "displayName": "Aristocrat Vandal",
+     "themeUuid": "38f408dc-416e-eda9-3ac5-21892c5f5ad1",
+     "contentTierUuid": "0cebb8be-46d7-c12a-d306-e9907bfc5a25",
+     "contentEditionUuid": null,
+     "displayIcon": null,
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/ArtDeco/AK_ArtDeco_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "d2cb89c5-4be5-efde-765e-43896e6e0a48",
+       "displayName": "Aristocrat Vandal",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/d2cb89c5-4be5-efde-765e-43896e6e0a48/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d2cb89c5-4be5-efde-765e-43896e6e0a48/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/ArtDeco/Chromas/Standard/AK_ArtDeco_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "9ff1a0e6-4f74-0e6d-9117-de8683db4eb5",
+       "displayName": "Aristocrat Vandal",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/9ff1a0e6-4f74-0e6d-9117-de8683db4eb5/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Rifles/AK/ArtDeco/Levels/AK_ArtDeco_Lv1_PrimaryAsset"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "29a0cfab-485b-f5d5-779a-b59f85e204a8",
+   "displayName": "Classic",
+   "category": "EEquippableCategory::Sidearm",
+   "defaultSkinUuid": "24aee897-4cdc-b0fd-e596-1ba90fa6d1b2",
+   "displayIcon": "https://media.valorant-api.com/weapons/29a0cfab-485b-f5d5-779a-b59f85e204a8/displayicon.png",
+   "killStreamIcon": "https://media.valorant-api.com/weapons/29a0cfab-485b-f5d5-779a-b59f85e204a8/killstreamicon.png",
+   "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/BasePistolPrimaryAsset",
+   "shopData": {
+    "cost": 0,
+    "category": "Pistols",
+    "shopOrderPriority": 0,
+    "categoryText": "Sidearms",
+    "gridPosition": {
+     "row": 0,
+     "column": 2
+    },
+    "canBeTrashed": true,
+    "image": null,
+    "newImage": "https://media.valorant-api.com/weapons/29a0cfab-485b-f5d5-779a-b59f85e204a8/shop/newimage.png",
+    "newImage2": null,
+    "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/BasePistolPurchase"
+   },
+   "skins": [
+    {
+     "uuid": "3e3ad47a-4383-73f1-4d92-1693059dae8f",
+     "displayName": "Random Favorite Skin",
+     "themeUuid": "0d7a5bfb-4850-098e-1821-d989bbfd58a8",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/3e3ad47a-4383-73f1-4d92-1693059dae8f/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Random/BasePistol_Random_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "093e8873-4d3d-b63d-e98f-d29fc401c8be",
+       "displayName": "Standard",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/093e8873-4d3d-b63d-e98f-d29fc401c8be/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Random/Chromas/Standard/BasePistol_Random_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "1b9b82e2-4352-e339-f0f8-7d96d16b48e0",
+       "displayName": "Random Favorite Skin",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/1b9b82e2-4352-e339-f0f8-7d96d16b48e0/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Random/Levels/BasePistol_Random_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "24aee897-4cdc-b0fd-e596-1ba90fa6d1b2",
+     "displayName": "Standard Classic",
+     "themeUuid": "5a629df4-4765-0214-bd40-fbb96542941f",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/24aee897-4cdc-b0fd-e596-1ba90fa6d1b2/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Standard/BasePistol_Standard_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "4b2d5b4f-4955-4208-286c-abadec250cdd",
+       "displayName": "Classic",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/4b2d5b4f-4955-4208-286c-abadec250cdd/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/4b2d5b4f-4955-4208-286c-abadec250cdd/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Standard/Chromas/Standard/BasePistol_Standard_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "51cbccad-487c-50ed-2ffd-c88b4240fab3",
+       "displayName": "Classic",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/51cbccad-487c-50ed-2ffd-c88b4240fab3/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Standard/BasePistol_Standard_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "111680fd-4562-f658-af1c-ed8f9cfe9f9c",
+     "displayName": "RGX 11z Pro Classic",
+     "themeUuid": "495d492c-435b-2742-202b-9bb1dd30f6b5",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/111680fd-4562-f658-af1c-ed8f9cfe9f9c/displayicon.png",
+     "wallpaper": "https://media.valorant-api.com/weaponskins/111680fd-4562-f658-af1c-ed8f9cfe9f9c/wallpaper.png",
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/BasePistol_Afterglow2_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "eda9dfed-4d9f-bf1f-9d47-8598aeebd14d",
+       "displayName": "RGX 11z Pro Classic",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/eda9dfed-4d9f-bf1f-9d47-8598aeebd14d/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/eda9dfed-4d9f-bf1f-9d47-8598aeebd14d/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/eda9dfed-4d9f-bf1f-9d47-8598aeebd14d/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Chromas/Standard/BasePistol_Afterglow2_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "6bdc383f-49cd-ca87-ea30-e89a400d4b6a",
+       "displayName": "RGX 11z Pro Classic Level 5\r\n(Variant 1 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/6bdc383f-49cd-ca87-ea30-e89a400d4b6a/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/6bdc383f-49cd-ca87-ea30-e89a400d4b6a/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/6bdc383f-49cd-ca87-ea30-e89a400d4b6a/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/438f4c63-491f-ebc7-01ba-1d9951237896_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Chromas/v1/BasePistol_Afterglow2_v1_PrimaryAsset"
+      },
+      {
+       "uuid": "63091ee5-47d9-f252-f7ad-09bb049c8673",
+       "displayName": "RGX 11z Pro Classic Level 5\r\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/63091ee5-47d9-f252-f7ad-09bb049c8673/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/63091ee5-47d9-f252-f7ad-09bb049c8673/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/63091ee5-47d9-f252-f7ad-09bb049c8673/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/407248b6-49b7-34a0-0d7a-49b71a9f6745_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Chromas/v2/BasePistol_Afterglow2_v2_PrimaryAsset"
+      },
+      {
+       "uuid": "bd0feedc-4571-773b-0f94-6dad613537d1",
+       "displayName": "RGX 11z Pro Classic Level 5\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/bd0feedc-4571-773b-0f94-6dad613537d1/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/bd0feedc-4571-773b-0f94-6dad613537d1/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/bd0feedc-4571-773b-0f94-6dad613537d1/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/e3404dcc-41e9-a36f-62bb-e49cabcf8784_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Chromas/v3/BasePistol_Afterglow2_v3_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "90cd5d86-4516-918b-29af-07b116f63aa9",
+       "displayName": "RGX 11z Pro Classic",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/90cd5d86-4516-918b-29af-07b116f63aa9/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/a73aac70-4273-acdf-9952-0db1202b2bb5_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Levels/BasePistol_Afterglow2_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "335af838-4f48-e2db-ca91-3d976aab34c2",
+       "displayName": "RGX 11z Pro Classic Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/a2977ae7-4839-f0b8-11b0-d3a1ab8a918a_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Levels/BasePistol_Afterglow2_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "c11deaae-4528-af24-25c6-7f8d928951a5",
+       "displayName": "RGX 11z Pro Classic Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/a7c1d830-42f2-d6e7-f5b7-1b828d29c8e0_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Levels/BasePistol_Afterglow2_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "44fb2542-45e5-f504-fdb5-fdb075ece7af",
+       "displayName": "RGX 11z Pro Classic Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/e167ee91-41e3-afb2-41ed-41850792777e_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Levels/BasePistol_Afterglow2_Lv4_PrimaryAsset"
+      },
+      {
+       "uuid": "4c741d16-4ab3-873f-99e0-7ab0c0643f08",
+       "displayName": "RGX 11z Pro Classic Level 5",
+       "levelItem": "EEquippableSkinLevelItem::KillCounter",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/c495d53f-4189-3a86-50b2-978dee108f68_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Afterglow2/Levels/BasePistol_Afterglow2_Lv5_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "8b2598eb-4db9-6338-4a25-c780402c780e",
+     "displayName": "Glitchpop Classic",
+     "themeUuid": "3737b313-45e6-4760-017f-60bc18c765dd",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/8b2598eb-4db9-6338-4a25-c780402c780e/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/BasePistol_Cyberpunk2_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "bb1e1703-4ea1-9be5-c145-4480a6b9f0d7",
+       "displayName": "Glitchpop Classic",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/bb1e1703-4ea1-9be5-c145-4480a6b9f0d7/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/bb1e1703-4ea1-9be5-c145-4480a6b9f0d7/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/bb1e1703-4ea1-9be5-c145-4480a6b9f0d7/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Chromas/Standard/BasePistol_Cyberpunk2_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "93b03058-467e-6d13-5554-4a88880430c7",
+       "displayName": "Glitchpop Classic Level 4\n(Variant 1 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/93b03058-467e-6d13-5554-4a88880430c7/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/93b03058-467e-6d13-5554-4a88880430c7/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/93b03058-467e-6d13-5554-4a88880430c7/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Chromas/Blue/BasePistol_Cyberpunk2_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "be6c975e-42d4-17cb-5591-dc8e11b4de05",
+       "displayName": "Glitchpop Classic Level 4\n(Variant 2 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/be6c975e-42d4-17cb-5591-dc8e11b4de05/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/be6c975e-42d4-17cb-5591-dc8e11b4de05/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/be6c975e-42d4-17cb-5591-dc8e11b4de05/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Chromas/Red/BasePistol_Cyberpunk2_Red_PrimaryAsset"
+      },
+      {
+       "uuid": "4d83874b-4385-a927-222c-3097cb330824",
+       "displayName": "Glitchpop Classic Level 4\n(Variant 3 Gold)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/4d83874b-4385-a927-222c-3097cb330824/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/4d83874b-4385-a927-222c-3097cb330824/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/4d83874b-4385-a927-222c-3097cb330824/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Chromas/Gold/BasePistol_Cyberpunk2_Gold_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "25cb63cd-416e-ab23-2377-d18638679871",
+       "displayName": "Glitchpop Classic",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/25cb63cd-416e-ab23-2377-d18638679871/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/f59f33e5-4158-0d7e-8747-28b76f0f2552_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Levels/BasePistol_Cyberpunk2_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "1a8103b0-4daf-2bee-6051-75a80cc49dce",
+       "displayName": "Glitchpop Classic Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/0ae41327-4608-ce6b-7200-47bb70ebbc0f_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Levels/BasePistol_Cyberpunk2_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "f7b66f96-46af-4003-7b9c-9d86a18fead8",
+       "displayName": "Glitchpop Classic Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/28bcd917-48a4-2600-6bf6-a88b13bef7d5_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Levels/BasePistol_Cyberpunk2_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "748397a3-42c7-7482-3451-57a28b3af4c3",
+       "displayName": "Glitchpop Classic Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/ceee9967-48aa-727b-ec9b-2ab9a6bd3404_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Cyberpunk2/Levels/BasePistol_Cyberpunk2_Lv4_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "d653f4a7-4e92-2559-0a97-2c9d46d009b3",
+     "displayName": "Prime Classic",
+     "themeUuid": "9436fe00-4156-e115-b11f-f69cac91a6a5",
+     "contentTierUuid": "60bca009-4182-7998-dee7-b8a2558dc369",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/d653f4a7-4e92-2559-0a97-2c9d46d009b3/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/BasePistol_HypeBeast_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "d9dce0ec-464c-df67-63a3-1f9a05d322ad",
+       "displayName": "Prime Classic",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/d9dce0ec-464c-df67-63a3-1f9a05d322ad/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d9dce0ec-464c-df67-63a3-1f9a05d322ad/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/d9dce0ec-464c-df67-63a3-1f9a05d322ad/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/Chromas/Standard/BasePistol_HypeBeast_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "42280760-422f-b5d1-4255-1e8993a817a4",
+       "displayName": "Prime Classic Level 4\r\n(Variant 1 Orange)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/42280760-422f-b5d1-4255-1e8993a817a4/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/42280760-422f-b5d1-4255-1e8993a817a4/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/42280760-422f-b5d1-4255-1e8993a817a4/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/Chromas/Orange/BasePistol_HypeBeast_Orange_PrimaryAsset"
+      },
+      {
+       "uuid": "02390051-4309-22d4-b733-c09fbfcf2e7f",
+       "displayName": "Prime Classic Level 4\r\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/02390051-4309-22d4-b733-c09fbfcf2e7f/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/02390051-4309-22d4-b733-c09fbfcf2e7f/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/02390051-4309-22d4-b733-c09fbfcf2e7f/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/Chromas/Blue/BasePistol_HypeBeast_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "9fcc46a1-42f8-6407-787d-cb9d3e0bb718",
+       "displayName": "Prime Classic Level 4\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/9fcc46a1-42f8-6407-787d-cb9d3e0bb718/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/9fcc46a1-42f8-6407-787d-cb9d3e0bb718/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/9fcc46a1-42f8-6407-787d-cb9d3e0bb718/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/Chromas/Yellow/BasePistol_HypeBeast_Yellow_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "c7695ce7-4fc9-1c79-64b3-8c8f9e21571c",
+       "displayName": "Prime Classic",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/c7695ce7-4fc9-1c79-64b3-8c8f9e21571c/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/72d67dd0-0d79-4c98-9e1d-c10068b024a8_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/BasePistol_HypeBeast_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "7b2c1232-460b-ab9a-1eca-55b5aee9ad08",
+       "displayName": "Prime Classic Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/7b2c1232-460b-ab9a-1eca-55b5aee9ad08/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/a670ee4b-a202-4c7f-8021-7e4e11840cff_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/BasePistol_HypeBeast_Lv2_PrimaryAsset"
+      },
+      {
+       "uuid": "4fc58223-43e7-a868-a6df-5e93be31369c",
+       "displayName": "Prime Classic Level 3",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/4fc58223-43e7-a868-a6df-5e93be31369c/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/4c99c871-f3b6-4bcc-87ff-2c83adaac322_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/BasePistol_HypeBeast_Lv3_PrimaryAsset"
+      },
+      {
+       "uuid": "e8a35ddb-4ce7-3867-154c-94803ed12a24",
+       "displayName": "Prime Classic Level 4",
+       "levelItem": "EEquippableSkinLevelItem::Finisher",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/e8a35ddb-4ce7-3867-154c-94803ed12a24/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/be82422e-f56b-4a8b-bc1b-b11d8e053618_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/HypeBeast/BasePistol_HypeBeast_Lv4_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "e72d72ab-4284-1469-b544-478a811a29a6",
+     "displayName": "Kingdom Classic",
+     "themeUuid": "4b6ce579-4a00-d107-6e45-50a5e77cc526",
+     "contentTierUuid": "0cebb8be-46d7-c12a-d306-e9907bfc5a25",
+     "contentEditionUuid": null,
+     "displayIcon": null,
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Kingdom/BasePistol_Kingdom_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "e7644f3c-42d3-8336-5135-17a4883032fd",
+       "displayName": "Kingdom Classic",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/e7644f3c-42d3-8336-5135-17a4883032fd/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/e7644f3c-42d3-8336-5135-17a4883032fd/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Kingdom/Chromas/Standard/BasePistol_Kingdom_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "6ab90b28-49f1-9e1b-5083-2da2de61e109",
+       "displayName": "Kingdom Classic",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/6ab90b28-49f1-9e1b-5083-2da2de61e109/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Guns/Sidearms/BasePistol/Kingdom/Levels/BasePistol_Kingdom_Lv1_PrimaryAsset"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "2f59173c-4bed-b6c3-2191-dea9b58be9c7",
+   "displayName": "Melee",
+   "category": "EEquippableCategory::Melee",
+   "defaultSkinUuid": "12cc9ed2-4430-d2fe-3064-f7a19b1ba7c7",
+   "displayIcon": "https://media.valorant-api.com/weapons/2f59173c-4bed-b6c3-2191-dea9b58be9c7/displayicon.png",
+   "killStreamIcon": "https://media.valorant-api.com/weapons/2f59173c-4bed-b6c3-2191-dea9b58be9c7/killstreamicon.png",
+   "assetPath": "ShooterGame/Content/Equippables/Melee/Melee_PrimaryAsset",
+   "shopData": null,
+   "skins": [
+    {
+     "uuid": "b5f42a00-425a-6fdf-61af-bb9a564c3d79",
+     "displayName": "Random Favorite Skin",
+     "themeUuid": "0d7a5bfb-4850-098e-1821-d989bbfd58a8",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/b5f42a00-425a-6fdf-61af-bb9a564c3d79/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Random/Melee_Random_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "d1d33fe3-444e-3391-cd3f-92ae4c15c3cd",
+       "displayName": "Standard",
+       "displayIcon": null,
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d1d33fe3-444e-3391-cd3f-92ae4c15c3cd/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Random/Chromas/Standard/Melee_Random_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "059c9307-4d19-00f3-c0e5-49b8bc66bd40",
+       "displayName": "Random Favorite Skin",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/059c9307-4d19-00f3-c0e5-49b8bc66bd40/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Random/Levels/Melee_Random_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "12cc9ed2-4430-d2fe-3064-f7a19b1ba7c7",
+     "displayName": "Melee",
+     "themeUuid": "5a629df4-4765-0214-bd40-fbb96542941f",
+     "contentTierUuid": null,
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/12cc9ed2-4430-d2fe-3064-f7a19b1ba7c7/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Standard/Melee_Base_Standard_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "cac83e5c-47a1-3519-5420-1db1fdbc4892",
+       "displayName": "Standard Melee",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/cac83e5c-47a1-3519-5420-1db1fdbc4892/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/cac83e5c-47a1-3519-5420-1db1fdbc4892/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Standard/Chromas/Standard/Melee_Base_Standard_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "854938f3-4532-b300-d9a2-379d987d7469",
+       "displayName": "Standard Melee",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/854938f3-4532-b300-d9a2-379d987d7469/displayicon.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Standard/Melee_Base_Standard_Lv1_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "9fb366b6-46df-a722-0cf2-9c9b85936f17",
+     "displayName": "RGX 11z Pro Blade",
+     "themeUuid": "5b09613d-470c-74f4-a69a-028474b703a6",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/9fb366b6-46df-a722-0cf2-9c9b85936f17/displayicon.png",
+     "wallpaper": "https://media.valorant-api.com/weaponskins/9fb366b6-46df-a722-0cf2-9c9b85936f17/wallpaper.png",
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Melee_Afterglow_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "8ceded3e-4365-9aa6-eb7e-bda2cd553d6f",
+       "displayName": "RGX 11z Pro Blade",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/8ceded3e-4365-9aa6-eb7e-bda2cd553d6f/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/8ceded3e-4365-9aa6-eb7e-bda2cd553d6f/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/8ceded3e-4365-9aa6-eb7e-bda2cd553d6f/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Chromas/Standard/Melee_Afterglow_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "bcd0308b-4f12-e460-e34c-dba6b25386df",
+       "displayName": "RGX 11z Pro Blade Level 2\r\n(Variant 1 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/bcd0308b-4f12-e460-e34c-dba6b25386df/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/bcd0308b-4f12-e460-e34c-dba6b25386df/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/bcd0308b-4f12-e460-e34c-dba6b25386df/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/5e7eae63-4ddd-9859-fdd9-1d894313c62a_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Chromas/Red/Melee_Afterglow_Red_PrimaryAsset"
+      },
+      {
+       "uuid": "5a902162-4810-106a-6fc6-87a0318d73d2",
+       "displayName": "RGX 11z Pro Blade Level 2\r\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/5a902162-4810-106a-6fc6-87a0318d73d2/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/5a902162-4810-106a-6fc6-87a0318d73d2/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/5a902162-4810-106a-6fc6-87a0318d73d2/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/fd579859-431a-07fc-df3a-f996b89cbc7b_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Chromas/Blue/Melee_Afterglow_Blue_PrimaryAsset"
+      },
+      {
+       "uuid": "05029e79-4c74-85c3-30ee-78ab3179b600",
+       "displayName": "RGX 11z Pro Blade Level 2\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/05029e79-4c74-85c3-30ee-78ab3179b600/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/05029e79-4c74-85c3-30ee-78ab3179b600/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/05029e79-4c74-85c3-30ee-78ab3179b600/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/feda7ab0-4c93-87be-f3a3-d88b4fdab039_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Chromas/Yellow/Melee_Afterglow_Yellow_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "a1762ed3-45bf-2dd5-776f-a18a33171e6f",
+       "displayName": "RGX 11z Pro Blade",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/a1762ed3-45bf-2dd5-776f-a18a33171e6f/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/ff91070b-4b02-e569-2fa3-41b3eb8cdfde_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Levels/Melee_Afterglow_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "d67af30b-4b2a-b1e6-3ac2-6aba74b885d4",
+       "displayName": "RGX 11z Pro Blade Level 2",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/d67af30b-4b2a-b1e6-3ac2-6aba74b885d4/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/99d27d45-4e1f-75ba-df79-c18f1b610628_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow/Levels/Melee_Afterglow_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "03de6b1a-4497-72e8-ae0c-2984b2e7e2b9",
+     "displayName": "RGX 11z Pro Firefly",
+     "themeUuid": "495d492c-435b-2742-202b-9bb1dd30f6b5",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/03de6b1a-4497-72e8-ae0c-2984b2e7e2b9/displayicon.png",
+     "wallpaper": "https://media.valorant-api.com/weaponskins/03de6b1a-4497-72e8-ae0c-2984b2e7e2b9/wallpaper.png",
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Melee_Afterglow2_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "dabe2b1d-4b49-95ad-ac09-108fda10c52c",
+       "displayName": "RGX 11z Pro Firefly",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/dabe2b1d-4b49-95ad-ac09-108fda10c52c/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/dabe2b1d-4b49-95ad-ac09-108fda10c52c/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/dabe2b1d-4b49-95ad-ac09-108fda10c52c/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Chromas/Standard/Melee_Afterglow2_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "7a68a469-4c7b-1c17-372d-2dbcd50fc114",
+       "displayName": "RGX 11z Pro Firefly Level 2\r\n(Variant 1 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/7a68a469-4c7b-1c17-372d-2dbcd50fc114/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/7a68a469-4c7b-1c17-372d-2dbcd50fc114/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/7a68a469-4c7b-1c17-372d-2dbcd50fc114/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/48fd5d34-4c8c-27c5-1fde-e78033747efa_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Chromas/v1/Melee_Afterglow2_v1_PrimaryAsset"
+      },
+      {
+       "uuid": "adda5898-4c18-582f-b147-478ec1d6c321",
+       "displayName": "RGX 11z Pro Firefly Level 2\r\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/adda5898-4c18-582f-b147-478ec1d6c321/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/adda5898-4c18-582f-b147-478ec1d6c321/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/adda5898-4c18-582f-b147-478ec1d6c321/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/bf18845c-4215-b1c9-ca63-e78c709516ba_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Chromas/v2/Melee_Afterglow2_v2_PrimaryAsset"
+      },
+      {
+       "uuid": "2d0c7deb-4f5a-40ea-8fe8-288e060d02c6",
+       "displayName": "RGX 11z Pro Firefly Level 2\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/2d0c7deb-4f5a-40ea-8fe8-288e060d02c6/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/2d0c7deb-4f5a-40ea-8fe8-288e060d02c6/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/2d0c7deb-4f5a-40ea-8fe8-288e060d02c6/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/5c2df1ef-4780-d7d3-5cd1-46bb06914d86_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Chromas/v3/Melee_Afterglow2_v3_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "424ed674-47dd-0488-de93-6cb8e13d0b90",
+       "displayName": "RGX 11z Pro Firefly",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/424ed674-47dd-0488-de93-6cb8e13d0b90/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/f66d3d18-49cb-14b4-58fb-a2b2010078b4_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Levels/Melee_Afterglow2_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "662449ea-4e5e-376a-6482-83b478355047",
+       "displayName": "RGX 11z Pro Firefly Level 2",
+       "levelItem": "EEquippableSkinLevelItem::Randomizer",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/4d4df3cb-4f64-3bee-db0a-a9b44ae85bcc_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow2/Levels/Melee_Afterglow2_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "91130713-44e6-8436-d34c-e3badaf241b7",
+     "displayName": "RGX 11z Pro Karambit",
+     "themeUuid": "629ff769-4e6b-016a-8fe5-5897bc64e3f0",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/91130713-44e6-8436-d34c-e3badaf241b7/displayicon.png",
+     "wallpaper": "https://media.valorant-api.com/weaponskins/91130713-44e6-8436-d34c-e3badaf241b7/wallpaper.png",
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Melee_Afterglow3_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "e0110689-40ad-f71c-0cce-34bd0d88843a",
+       "displayName": "RGX 11z Pro Karambit",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/e0110689-40ad-f71c-0cce-34bd0d88843a/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/e0110689-40ad-f71c-0cce-34bd0d88843a/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/e0110689-40ad-f71c-0cce-34bd0d88843a/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Chromas/Standard/Melee_Afterglow3_Standard_PrimaryAsset"
+      },
+      {
+       "uuid": "f53ab2fc-46e1-3f0c-1845-24876a8d5efa",
+       "displayName": "RGX 11z Pro Karambit Level 2\n(Variant 1 Red)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/f53ab2fc-46e1-3f0c-1845-24876a8d5efa/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/f53ab2fc-46e1-3f0c-1845-24876a8d5efa/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/f53ab2fc-46e1-3f0c-1845-24876a8d5efa/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/577789ca-499d-a9de-6c84-05b1f2ffc092_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Chromas/v1/Melee_Afterglow3_v1_PrimaryAsset"
+      },
+      {
+       "uuid": "3013ae29-4ad9-f264-c2f9-eb99c9cf9242",
+       "displayName": "RGX 11z Pro Karambit Level 2\n(Variant 2 Blue)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/3013ae29-4ad9-f264-c2f9-eb99c9cf9242/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/3013ae29-4ad9-f264-c2f9-eb99c9cf9242/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/3013ae29-4ad9-f264-c2f9-eb99c9cf9242/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/bb8cfce9-42cf-2df6-baa7-8e9fd94249f8_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Chromas/v2/Melee_Afterglow3_v2_PrimaryAsset"
+      },
+      {
+       "uuid": "1ecc7089-4da3-ed68-6436-66b088b34df6",
+       "displayName": "RGX 11z Pro Karambit Level 2\r\n(Variant 3 Yellow)",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/1ecc7089-4da3-ed68-6436-66b088b34df6/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/1ecc7089-4da3-ed68-6436-66b088b34df6/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/1ecc7089-4da3-ed68-6436-66b088b34df6/swatch.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/c2225b50-4dfc-440d-6cb0-01bf969884de_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Chromas/v3/Melee_Afterglow3_v3_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "9f09d408-4e55-b9bb-580a-9fa37e3730b5",
+       "displayName": "RGX 11z Pro Karambit",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/9f09d408-4e55-b9bb-580a-9fa37e3730b5/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/d13b347c-4cdd-f596-23fd-26b619981d86_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Levels/Melee_Afterglow3_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "d8f41fff-42c5-6c34-dd96-759350ea9f4c",
+       "displayName": "RGX 11z Pro Karambit Level 2\nPress inspect twice quickly to trigger rainbow effect",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/99d9c64e-407d-5935-b5fc-cf8cf4ad89de_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Afterglow3/Levels/Melee_Afterglow3_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "ddc025b2-475f-889a-2800-80b4215582bc",
+     "displayName": "Glitchpop Dagger",
+     "themeUuid": "5b014f36-414b-4703-9c65-1876c630feaa",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/ddc025b2-475f-889a-2800-80b4215582bc/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk/Melee__Cyberpunk_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "9d137aeb-41a1-a84f-3523-5194e24cc580",
+       "displayName": "Glitchpop Dagger",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/9d137aeb-41a1-a84f-3523-5194e24cc580/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/9d137aeb-41a1-a84f-3523-5194e24cc580/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk/Chromas/Standard/Melee__Cyberpunk_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "48ce4a70-4207-623b-4739-bfb937812432",
+       "displayName": "Glitchpop Dagger",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/48ce4a70-4207-623b-4739-bfb937812432/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/87e9e556-41a8-401d-a87f-69b65162d0ba_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk/Melee__Cyberpunk_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "29bd8b5b-4d19-b6af-70c3-4797c0482e1c",
+       "displayName": "Glitchpop Dagger Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/dc77ebf0-b868-421d-b182-a71ea5c7429e_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk/Melee__Cyberpunk_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "f0c42e14-4a92-132d-dfd4-cbbef103340c",
+     "displayName": "Glitchpop Axe",
+     "themeUuid": "3737b313-45e6-4760-017f-60bc18c765dd",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/f0c42e14-4a92-132d-dfd4-cbbef103340c/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk2/Melee_Cyberpunk2_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "ded15275-482e-e9da-0002-1b9d495d2e98",
+       "displayName": "Glitchpop Axe",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/ded15275-482e-e9da-0002-1b9d495d2e98/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/ded15275-482e-e9da-0002-1b9d495d2e98/fullrender.png",
+       "swatch": "https://media.valorant-api.com/weaponskinchromas/ded15275-482e-e9da-0002-1b9d495d2e98/swatch.png",
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk2/Chromas/Standard/Melee_Cyberpunk2_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "f27623a6-40de-20b9-17b5-c5bed27453a7",
+       "displayName": "Glitchpop Axe",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/f27623a6-40de-20b9-17b5-c5bed27453a7/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/c1091b0b-48e6-c851-8b5b-728f535082d5_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk2/Levels/Melee_Cyberpunk2_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "3d6a7e42-4f6b-ee22-fa38-6cb370c93943",
+       "displayName": "Glitchpop Axe Level 2",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/e02cc920-465e-3f1c-b0cf-2e9e79cbdcaa_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Cyberpunk2/Levels/Melee_Cyberpunk2_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "e100dff1-4cf5-54ec-aa65-6fadbc22973b",
+     "displayName": "Prime Axe",
+     "themeUuid": "9436fe00-4156-e115-b11f-f69cac91a6a5",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": "https://media.valorant-api.com/weaponskins/e100dff1-4cf5-54ec-aa65-6fadbc22973b/displayicon.png",
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/HypeBeast/Melee_Base_HypeBeast_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "d2e296d9-448e-c58f-2229-14a481906686",
+       "displayName": "Prime Axe",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/d2e296d9-448e-c58f-2229-14a481906686/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/d2e296d9-448e-c58f-2229-14a481906686/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/HypeBeast/Chromas/Standard/Melee_Base_HypeBeast_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "249b0e46-4a11-f045-51bb-649151cd802a",
+       "displayName": "Prime Axe",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/249b0e46-4a11-f045-51bb-649151cd802a/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/aefe0720-5997-4a4e-8b6c-56a0d00573eb_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/HypeBeast/Levels/Melee_Base_HypeBeast_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "df1ace24-4acb-e615-24eb-6e95b7e44dc5",
+       "displayName": "Prime Axe Level 2",
+       "levelItem": "EEquippableSkinLevelItem::VFX",
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/df1ace24-4acb-e615-24eb-6e95b7e44dc5/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/316137d8-1ce8-4f00-9ee5-97d3df6561de_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/HypeBeast/Levels/Melee_Base_HypeBeast_Lv2_PrimaryAsset"
+      }
+     ]
+    },
+    {
+     "uuid": "6417e12d-4f03-13d4-8704-20bf3a1bcb5b",
+     "displayName": "Blade of Serket",
+     "themeUuid": "b3336fdf-496b-125d-9a81-8f838455211b",
+     "contentTierUuid": "e046854e-406c-37f4-6607-19a9ba8426fc",
+     "contentEditionUuid": null,
+     "displayIcon": null,
+     "wallpaper": null,
+     "assetPath": "ShooterGame/Content/Equippables/Melee/Egypt/Melee_Egypt_PrimaryAsset",
+     "chromas": [
+      {
+       "uuid": "c540628b-41e2-1789-92ad-7084372b03ee",
+       "displayName": "Blade of Serket",
+       "displayIcon": "https://media.valorant-api.com/weaponskinchromas/c540628b-41e2-1789-92ad-7084372b03ee/displayicon.png",
+       "fullRender": "https://media.valorant-api.com/weaponskinchromas/c540628b-41e2-1789-92ad-7084372b03ee/fullrender.png",
+       "swatch": null,
+       "streamedVideo": null,
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Egypt/Chromas/Standard/Melee_Egypt_Standard_PrimaryAsset"
+      }
+     ],
+     "levels": [
+      {
+       "uuid": "ed0080a9-4d77-d279-5a5c-f2bdb630307d",
+       "displayName": "Blade of Serket",
+       "levelItem": null,
+       "displayIcon": "https://media.valorant-api.com/weaponskinlevels/ed0080a9-4d77-d279-5a5c-f2bdb630307d/displayicon.png",
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/0e03c9ca-438a-3dbf-5094-fabed5f4db5c_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Egypt/Levels/Melee_Egypt_Lv1_PrimaryAsset"
+      },
+      {
+       "uuid": "a58b52ec-454d-1222-289b-6398e704c18f",
+       "displayName": "Blade of Serket Level 2",
+       "levelItem": "EEquippableSkinLevelItem::Animation",
+       "displayIcon": null,
+       "streamedVideo": "https://valorant.dyn.riotcdn.net/x/videos/release-13.11/cad6a892-4ad9-604a-3a2c-83aef3a09660_default_universal.mp4",
+       "assetPath": "ShooterGame/Content/Equippables/Melee/Egypt/Levels/Melee_Egypt_Lv2_PrimaryAsset"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

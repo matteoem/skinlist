@@ -1,0 +1,89 @@
+{
+ "status": 200,
+ "data": [
+  {
+   "uuid": "495d492c-435b-2742-202b-9bb1dd30f6b5",
+   "displayName": "RGX 11z Pro",
+   "displayIcon": "https://media.valorant-api.com/themes/495d492c-435b-2742-202b-9bb1dd30f6b5/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Afterglow2_PrimaryAsset"
+  },
+  {
+   "uuid": "629ff769-4e6b-016a-8fe5-5897bc64e3f0",
+   "displayName": "RGX 11z Pro",
+   "displayIcon": "https://media.valorant-api.com/themes/629ff769-4e6b-016a-8fe5-5897bc64e3f0/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Afterglow3_PrimaryAsset"
+  },
+  {
+   "uuid": "5b09613d-470c-74f4-a69a-028474b703a6",
+   "displayName": "RGX 11z Pro",
+   "displayIcon": "https://media.valorant-api.com/themes/5b09613d-470c-74f4-a69a-028474b703a6/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Afterglow_PrimaryAsset"
+  },
+  {
+   "uuid": "38f408dc-416e-eda9-3ac5-21892c5f5ad1",
+   "displayName": "Aristocrat",
+   "displayIcon": "https://media.valorant-api.com/themes/38f408dc-416e-eda9-3ac5-21892c5f5ad1/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_ArtDeco_PrimaryAsset"
+  },
+  {
+   "uuid": "3737b313-45e6-4760-017f-60bc18c765dd",
+   "displayName": "Glitchpop",
+   "displayIcon": "https://media.valorant-api.com/themes/3737b313-45e6-4760-017f-60bc18c765dd/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Cyberpunk2_PrimaryAsset"
+  },
+  {
+   "uuid": "5b014f36-414b-4703-9c65-1876c630feaa",
+   "displayName": "Glitchpop",
+   "displayIcon": "https://media.valorant-api.com/themes/5b014f36-414b-4703-9c65-1876c630feaa/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Cyberpunk_PrimaryAsset"
+  },
+  {
+   "uuid": "b3336fdf-496b-125d-9a81-8f838455211b",
+   "displayName": "Sarmad",
+   "displayIcon": "https://media.valorant-api.com/themes/b3336fdf-496b-125d-9a81-8f838455211b/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Egypt_PrimaryAsset"
+  },
+  {
+   "uuid": "9436fe00-4156-e115-b11f-f69cac91a6a5",
+   "displayName": "Prime",
+   "displayIcon": "https://media.valorant-api.com/themes/9436fe00-4156-e115-b11f-f69cac91a6a5/displayicon.png",
+   "storeFeaturedImage": "https://media.valorant-api.com/themes/9436fe00-4156-e115-b11f-f69cac91a6a5/storefeaturedimage.png",
+   "assetPath": "ShooterGame/Content/Themes/Theme_HypeBeast_PrimaryAsset"
+  },
+  {
+   "uuid": "4b6ce579-4a00-d107-6e45-50a5e77cc526",
+   "displayName": "Kingdom",
+   "displayIcon": null,
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Kingdom_PrimaryAsset"
+  },
+  {
+   "uuid": "0d7a5bfb-4850-098e-1821-d989bbfd58a8",
+   "displayName": "Random",
+   "displayIcon": null,
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Random_PrimaryAsset"
+  },
+  {
+   "uuid": "4479eea8-4820-c69b-3912-f5ac678fcedc",
+   "displayName": "Reaver",
+   "displayIcon": "https://media.valorant-api.com/themes/4479eea8-4820-c69b-3912-f5ac678fcedc/displayicon.png",
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_SoulStealer_PrimaryAsset"
+  },
+  {
+   "uuid": "5a629df4-4765-0214-bd40-fbb96542941f",
+   "displayName": "Standard",
+   "displayIcon": null,
+   "storeFeaturedImage": null,
+   "assetPath": "ShooterGame/Content/Themes/Theme_Standard_PrimaryAsset"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+rules_version = '2';
+
+// Who can see what. Tested in tests/rules/ against the emulator (npm run test:rules).
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function pairId(a, b) { return a < b ? a + '_' + b : b + '_' + a; }
+    function acceptedFriend(other) {
+      let f = /databases/$(db)/documents/friendships/$(pairId(me(), other));
+      return exists(f) && get(f).data.status == 'accepted';
+    }
+
+    // Nickname reservation: one doc per "name#1234", never changed or freed.
+    // shortcut: a user could reserve extra nicknames before creating the profile; harmless at friends-group scale,
+    // close it with a Cloud Function if the app ever goes public.
+    match /nicknames/{key} {
+      allow get: if signedIn();
+      allow create: if signedIn()
+        && key.matches('^[a-z0-9_]{3,16}#[0-9]{4}$')
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == me()
+        && !exists(/databases/$(db)/documents/users/$(me()));
+    }
+
+    // Public profile: only the nickname. Created together with the reservation, immutable.
+    match /users/{uid} {
+      allow get: if signedIn();
+      allow create: if signedIn() && uid == me()
+        && request.resource.data.keys().hasOnly(['nick', 'nickKey'])
+        && request.resource.data.nick.lower() == request.resource.data.nickKey
+        && getAfter(/databases/$(db)/documents/nicknames/$(request.resource.data.nickKey)).data.uid == me();
+    }
+
+    match /wishlists/{uid} {
+      allow get: if signedIn() && (uid == me() || acceptedFriend(uid));
+      allow create, update: if signedIn() && uid == me()
+        && request.resource.data.keys().hasOnly(['items', 'updatedAt'])
+        && request.resource.data.items is map
+        && request.resource.data.items.size() <= 2000;
+      allow delete: if signedIn() && uid == me();
+    }
+
+    // Doc id is the sorted uid pair, so there is at most one friendship per pair.
+    match /friendships/{id} {
+      allow get: if signedIn() && me() in id.split('_');
+      allow list: if signedIn() && me() in resource.data.users;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['users', 'from', 'to', 'status'])
+        && request.resource.data.from == me()
+        && request.resource.data.to != me()
+        && request.resource.data.users == [me(), request.resource.data.to]
+        && request.resource.data.status == 'pending'
+        && id == pairId(me(), request.resource.data.to)
+        && exists(/databases/$(db)/documents/users/$(request.resource.data.to));
+      // Only the receiver can accept, and accepting is the only possible change.
+      allow update: if signedIn()
+        && resource.data.to == me()
+        && resource.data.status == 'pending'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status == 'accepted';
+      // Either side can decline, cancel or unfriend.
+      allow delete: if signedIn() && me() in resource.data.users;
+    }
+  }
+}
